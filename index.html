@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Stats</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* Number Counter Animation (CSS Only) */
+    .counter {
+      animation: countUp 2s ease-out forwards;
+    }
+
+    @keyframes countUp {
+      from {
+        transform: translateY(20px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-gray-100 min-h-screen p-6">
+
+  <!-- Title -->
+  <h1 class="text-3xl font-bold mb-6 text-center">Admin Dashboard</h1>
+
+  <!-- Grid -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+
+    <!-- Users -->
+    <div class="bg-gradient-to-r from-blue-500 to-indigo-500 text-white p-6 rounded-xl shadow-lg">
+      <div class="flex items-center justify-between">
+        <div>
+          <p class="text-sm opacity-80">Users</p>
+          <h2 class="text-3xl font-bold counter">12,450</h2>
+        </div>
+        <div class="text-4xl">👤</div>
+      </div>
+    </div>
+
+    <!-- Sales -->
+    <div class="bg-gradient-to-r from-green-500 to-emerald-500 text-white p-6 rounded-xl shadow-lg">
+      <div class="flex items-center justify-between">
+        <div>
+          <p class="text-sm opacity-80">Sales</p>
+          <h2 class="text-3xl font-bold counter">3,280</h2>
+        </div>
+        <div class="text-4xl">🛒</div>
+      </div>
+    </div>
+
+    <!-- Revenue -->
+    <div class="bg-gradient-to-r from-purple-500 to-pink-500 text-white p-6 rounded-xl shadow-lg">
+      <div class="flex items-center justify-between">
+        <div>
+          <p class="text-sm opacity-80">Revenue</p>
+          <h2 class="text-3xl font-bold counter">₹8.4L</h2>
+        </div>
+        <div class="text-4xl">💰</div>
+      </div>
+    </div>
+
+    <!-- Orders -->
+    <div class="bg-gradient-to-r from-orange-500 to-red-500 text-white p-6 rounded-xl shadow-lg">
+      <div class="flex items-center justify-between">
+        <div>
+          <p class="text-sm opacity-80">Orders</p>
+          <h2 class="text-3xl font-bold counter">1,920</h2>
+        </div>
+        <div class="text-4xl">📦</div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
